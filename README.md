@@ -72,6 +72,7 @@ See [Helsinki-NLP/UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) for 
 * [Stanza](https://stanfordnlp.github.io/stanza/) — Python package for tokenization, multi-word-tokenization, lemmatization, POS, dependency parsing, NER
 * [nlp-uk](https://github.com/brown-uk/nlp_uk) — Tools for cleaning and normalizing texts, tokenization, lemmatization, POS, disambiguation
 * [NLP-Cube](https://github.com/adobe/NLP-Cube) - Python package for tokenization, sentence splitting, multi-word-tokenization, lemmatization, part-of-speech tagging and dependency parsing.
+* [ukr-dev-kit](https://github.com/MaxKarasha/ukr-dev-kit) — linter for surzhyk, calques and typography; checks for Ukrainian localization (plural forms, placeholders); validators and generators for Ukrainian IDs (RNOKPP, EDRPOU, IBAN); official transliteration; numbers to words; TTS; AI-writing-style scanner. Pure Python, also packaged as AI-agent skills
 
  
 
