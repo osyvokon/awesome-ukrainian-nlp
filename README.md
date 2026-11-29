@@ -58,6 +58,7 @@ See [Helsinki-NLP/UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) for 
 * [Word stress dictionary](https://github.com/lang-uk/ukrainian-word-stress-dictionary) — word stress for 2.7M word forms. See [ukrainian-word-stress](https://github.com/lang-uk/ukrainian-word-stress) 
 * [Heteronyms](https://github.com/lang-uk/ukrainian-heteronyms-dictionary) — words that share the same spelling but have different meaning/pronunciation.
 * [Abbreviations](https://github.com/lang-uk/ukrainian-abbreviations-dictionary) — map abbreviation to expansion
+* [ukrainian-word-lists](https://github.com/kraiwen23/ukrainian-word-lists) — all 5- and 6-letter word forms (26K / 65K) expanded from the uk_UA Hunspell dictionary, TXT/JSON; handy for word games and spell checks
 
 ### Prompts
 
